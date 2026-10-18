@@ -29,6 +29,9 @@
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-graduation-cap"></i></a></li>
       {% endif %}
+      {% if author.alphaxiv %}
+        <li><a href="{{ author.alphaxiv }}" target="_blank" rel="noopener noreferrer"><i aria-hidden="true"><svg class="alphaxiv-icon" viewBox="84 200 778 605" fill="none" stroke="currentColor" stroke-width="83"><path d="M113 548L328 332A88 88 0 0 1 452 332L553 433M431 453L262 622A85 85 0 0 0 382 742L832 292M695 575L832 713"/></svg></i></a></li>
+      {% endif %}
       {% if author.twitter %}
         <li><a href="https://twitter.com/{{ author.twitter }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i></a></li>
       {% endif %}

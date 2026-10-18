@@ -182,6 +182,12 @@
       transition: color 0.2s ease;
     }
 
+    .alphaxiv-icon {
+      width: 1.28571429em;
+      height: 1em;
+      vertical-align: -0.125em;
+    }
+
     @media (hover: hover) {
       &:hover {
         text-decoration: none;
