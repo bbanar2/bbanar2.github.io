@@ -48,6 +48,12 @@ html {
   scrollbar-gutter: stable;
 }
 
+// No fade-in of the header on page load: pages switch without any effect
+.masthead {
+  -webkit-animation: none;
+  animation: none;
+}
+
 // Show focus ring only for keyboard navigation, not mouse clicks
 a:focus:not(:focus-visible) {
   outline: none;
