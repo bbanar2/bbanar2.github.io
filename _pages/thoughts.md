@@ -21,3 +21,28 @@ Seriously, what's the difference? :)
 **A take:** In Music AI, regardless of autonomy/co-creation, local/non-local models, real-time/offline, single-push generation/text-to-music, or controllable generation, the main issue is aesthetics, and the cost of being unopinionated is too much, and the current music AI landscape is not doing well at all along these lines. I've come across this view a lot in musical communities; people who have soloed on stage at paid gigs in front of a couple of hundred people mostly agree, based on my conversations. Sorry not sorry, I have to be strongly opinionated here, for the greater good :)
 
 Regardless of where the system sits in terms of these axes, it should have serious autonomy to be respected and at the same time that autonomy should be well-utilised. **The system should make decisions and they'd better be good ones**, this is an AI-based setting anyway. The 808-effect analogy mostly doesn't hold here; machines should be much more involved now, doing much more heavy lifting in terms of creativity.
+
+<hr class="take-divider">
+
+From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics, November 2, at Senate House: **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
+
+<div class="slides" tabindex="0" aria-label="Slides: Aesthetics Is the Bottleneck in Music AI">
+  <div class="slides__frame">
+    <div class="slides__slide"><img src="/images/talks/aesthetics-music-ai/slide-1.png" alt="Slide 1 of 6"></div>
+    <div class="slides__slide" hidden><img src="/images/talks/aesthetics-music-ai/slide-2.png" alt="Slide 2 of 6" loading="lazy"></div>
+    <div class="slides__slide" hidden><img src="/images/talks/aesthetics-music-ai/slide-3.png" alt="Slide 3 of 6" loading="lazy"></div>
+    <div class="slides__slide" hidden><img src="/images/talks/aesthetics-music-ai/slide-4.png" alt="Slide 4 of 6" loading="lazy"></div>
+    <div class="slides__slide" hidden><img src="/images/talks/aesthetics-music-ai/slide-5.png" alt="Slide 5 of 6" loading="lazy"></div>
+    <div class="slides__slide" hidden>
+      <img src="/images/talks/aesthetics-music-ai/slide-6.png" alt="Slide 6 of 6" loading="lazy">
+      <a class="slides__link" style="left: 66.04%; top: 37.6%; width: 5.1%; height: 4.26%;" href="https://www.youtube.com/watch?v=_idgB8oWoBE&amp;t=6s" target="_blank" rel="noopener noreferrer" aria-label="Clip A"></a>
+      <a class="slides__link" style="left: 7.5%; top: 42.42%; width: 5.1%; height: 4.26%;" href="https://www.youtube.com/watch?v=OjETibEMbJY&amp;t=47s" target="_blank" rel="noopener noreferrer" aria-label="Clip B"></a>
+    </div>
+  </div>
+  <div class="slides__bar">
+    <button type="button" class="slides__prev" aria-label="Previous slide">&larr;</button>
+    <span class="slides__count">1 / 6</span>
+    <button type="button" class="slides__next" aria-label="Next slide">&rarr;</button>
+  </div>
+</div>
+<script src="/assets/js/slides.js"></script>

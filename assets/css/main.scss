@@ -134,6 +134,63 @@ button {
   margin-top: 0;
 }
 
+// In-page slide viewer (Thoughts page): one slide at a time, arrows below
+.slides {
+  margin: 1.25em 0 0.5em;
+  outline: none;
+}
+.slides__frame {
+  position: relative;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.slides__slide {
+  position: relative;
+}
+.slides__slide[hidden] {
+  display: none;
+}
+.slides__slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720 / 405;
+}
+.slides__link {
+  position: absolute;
+  border: 0 !important;
+}
+.slides__bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  margin-top: 0.5em;
+  font-size: 0.85em;
+  color: $gray;
+}
+.slides__bar button {
+  border: 0;
+  background: none;
+  padding: 0.25em 0.6em;
+  font-size: 1.2em;
+  line-height: 1;
+  color: $text-color;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+.slides__bar button:hover {
+  color: $link-color;
+}
+.slides__bar button:disabled {
+  color: $light-gray;
+  cursor: default;
+}
+
 .tag-group {
   margin-bottom: 0.6em;
 }
