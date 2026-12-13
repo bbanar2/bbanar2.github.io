@@ -6,6 +6,9 @@ main:
   - title: "Music"
     url: /music/
 
+  - title: "Personal Wiki"
+    url: https://bbanar2.github.io/wiki/
+
   # - title: "Publications"
   #   url: /publications/
 

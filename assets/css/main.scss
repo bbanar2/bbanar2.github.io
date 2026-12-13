@@ -42,6 +42,12 @@
 
 /* Custom styles */
 
+// Always keep the scrollbar's space, so the header links stay put on short and
+// long pages (and line up with the wiki's header, which does the same)
+html {
+  scrollbar-gutter: stable;
+}
+
 // Show focus ring only for keyboard navigation, not mouse clicks
 a:focus:not(:focus-visible) {
   outline: none;
