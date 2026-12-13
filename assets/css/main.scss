@@ -44,14 +44,60 @@
 
 // Always keep the scrollbar's space, so the header links stay put on short and
 // long pages (and line up with the wiki's header, which does the same)
-html {
-  scrollbar-gutter: stable;
+// (desktop only: phone scrollbars float over the page, and a reserved strip
+// there would push the centred header off-centre)
+@media (min-width: 768px) {
+  html {
+    scrollbar-gutter: stable;
+  }
 }
 
-// No fade-in of the header on page load: pages switch without any effect
-.masthead {
-  -webkit-animation: none;
-  animation: none;
+// No fade-in on page load (header, sidebar, content, footer all used "intro"):
+// pages switch without any effect
+@-webkit-keyframes intro { from { opacity: 1; } to { opacity: 1; } }
+@keyframes intro { from { opacity: 1; } to { opacity: 1; } }
+
+// Header links: hover is only a soft colour change to blue (no sliding bar)
+.greedy-nav a {
+  transition: color 0.15s ease;
+}
+.greedy-nav .visible-links a:before {
+  display: none;
+}
+
+// Phones: drop the empty title slot and tighten the gaps, so About, Music and
+// Personal Wiki fit on one row instead of one going behind the menu button
+@media (max-width: 767px) {
+  .greedy-nav .visible-links .masthead__menu-item--lg {
+    display: none;
+  }
+  .greedy-nav a {
+    margin: 0 0.6rem;
+  }
+  .greedy-nav .visible-links .masthead__menu-item--lg + li a {
+    margin-left: 0;
+  }
+  // a row whose gaps come only from the margins (spaces between items in the
+  // HTML no longer count), centred in the bar
+  .greedy-nav {
+    text-align: center;
+  }
+  .greedy-nav .visible-links {
+    display: inline-flex;
+  }
+}
+
+// Slimmer header and footer bars
+.masthead__inner-wrap {
+  padding-top: 0.25em;
+  padding-bottom: 0.25em;
+}
+.page__footer footer {
+  margin-top: 0.75em;
+  padding-bottom: 0.75em;
+}
+body {
+  padding-bottom: 6em;
 }
 
 // Show focus ring only for keyboard navigation, not mouse clicks
@@ -66,11 +112,26 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
+// Between entries inside a section: a short line, so it reads as a pause,
+// not as the start of a new section
 .take-divider {
   border: 0;
   border-top: 1px solid #e2e6ea;
-  width: 100%;
-  margin: 2em 0;
+  width: 3em;
+  margin: 1.75em 0;
+}
+
+// Section headings in a page (e.g. "Music" on Thoughts): the site's own font,
+// not the decorative serif, with the thin line underneath
+.page__content h2 {
+  font-family: $global-font-family;
+  font-weight: 600;
+  font-size: $type-size-4;
+  letter-spacing: -0.01em;
+  margin: 2.5em 0 1em;
+}
+.page__content > h2:first-child {
+  margin-top: 0;
 }
 
 .tag-group {

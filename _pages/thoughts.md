@@ -1,10 +1,14 @@
 ---
-permalink: /music/
-title: "Music"
-excerpt: "Music"
+permalink: /thoughts/
+title: "Thoughts"
+excerpt: "Thoughts"
 author_profile: true
 hide_title: true
+redirect_from:
+  - /music/
 ---
+
+## Music
 
 In my opinion, <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=_idgB8oWoBE&t=6s">this</a> is the best 30 seconds of music ever composed,
 

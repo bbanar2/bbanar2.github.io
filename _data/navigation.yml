@@ -3,8 +3,8 @@ main:
   - title: "About"
     url: /about/
 
-  - title: "Music"
-    url: /music/
+  - title: "Thoughts"
+    url: /thoughts/
 
   - title: "Personal Wiki"
     url: https://bbanar2.github.io/wiki/
