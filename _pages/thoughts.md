@@ -24,7 +24,7 @@ Regardless of where the system sits in terms of these axes, it should have serio
 
 <hr class="take-divider">
 
-From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics, November 2, at Senate House: **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
+From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics, November 2, 2026, at Senate House: **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
 
 <div class="slides" tabindex="0" aria-label="Slides: Aesthetics Is the Bottleneck in Music AI">
   <div class="slides__frame">
