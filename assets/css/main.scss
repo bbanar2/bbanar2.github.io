@@ -85,6 +85,11 @@
   .greedy-nav .visible-links {
     display: inline-flex;
   }
+  /* all three links fit, so never show the overflow button or list */
+  .greedy-nav button,
+  .greedy-nav .hidden-links {
+    display: none !important;
+  }
 }
 
 // Slimmer header and footer bars
