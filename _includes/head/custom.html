@@ -35,4 +35,38 @@
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 
+{% raw %}
+<!-- Faster switching between the site's four pages (About, Thoughts, Personal Wiki, Paper Map).
+     1. Chrome and Edge get the linked page ready while the mouse rests on its link.
+     2. Every browser: a little after this page has loaded, the other pages and their styles,
+        scripts and map data are downloaded quietly once per visit, so a click finds them in
+        the browser's cache. Skipped on data-saving and very slow connections. -->
+<script type="speculationrules">
+{"prerender": [{"where": {"or": [{"href_matches": "/"}, {"href_matches": "/thoughts/"}, {"href_matches": "/wiki/"}, {"href_matches": "/papers/"}]}, "eagerness": "moderate"}]}
+</script>
+<script>
+(function () {
+  var pages = ["/", "/thoughts/", "/wiki/", "/papers/"], c = navigator.connection;
+  if (location.hostname !== "bbanar2.github.io" || !window.fetch || !window.DOMParser) return;
+  if (c && (c.saveData || /2g/.test(c.effectiveType || ""))) return;
+  try { if (sessionStorage.getItem("warm")) return; sessionStorage.setItem("warm", "1"); } catch (e) { return; }
+  function warm() {
+    pages.forEach(function (p) {
+      var here = location.pathname;
+      if (here === p || (p !== "/" && here.indexOf(p) === 0)) return;   // the page we are on
+      fetch(p).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html"), base = new URL(p, location.origin);
+        var parts = doc.querySelectorAll('link[rel="stylesheet"][href], script[src], link[rel="preload"][as="fetch"][href]');
+        Array.prototype.forEach.call(parts, function (el) {
+          var u = new URL(el.getAttribute("href") || el.getAttribute("src"), base);
+          if (u.origin === location.origin) fetch(u.href).catch(function () {});
+        });
+      }).catch(function () {});
+    });
+  }
+  window.addEventListener("load", function () { setTimeout(warm, 2500); });
+})();
+</script>
+{% endraw %}
+
 <!-- end custom head snippets -->
