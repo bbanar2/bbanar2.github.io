@@ -12,6 +12,22 @@
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
     {% endif %}
+    {% comment %}
+      The picture appears whole. While it is still downloading (the first page of a visit)
+      it is kept out of sight, since a picture shown as it arrives fills in from the top;
+      it is shown the moment it is complete. When the browser already has it (every later
+      page) this does nothing. Its place in the layout is kept either way.
+    {% endcomment %}
+    <script>
+      (function () {
+        var box = document.currentScript.parentNode, img = box.querySelector("img");
+        if (!img || img.complete) return;
+        var show = function () { img.style.visibility = ""; };
+        img.style.visibility = "hidden";
+        img.addEventListener("load", show);
+        img.addEventListener("error", show);
+      })();
+    </script>
   </div>
 
   <div class="author__content">

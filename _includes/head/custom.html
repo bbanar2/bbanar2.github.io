@@ -38,10 +38,12 @@
 {% raw %}
 <!-- Faster switching between the site's four pages (About, Thoughts, Personal Wiki, Paper Map).
      1. Chrome and Edge get the linked page ready while the mouse rests on its link.
-     2. Every browser: as soon as this page is read, the other pages and their styles,
-        scripts and map data start downloading quietly (low priority, once per visit), so a
-        click finds them in the browser's cache. Skipped on data-saving and very slow
-        connections. -->
+     2. Every browser: once this page has finished loading, the other pages and their
+        styles, scripts and map data are downloaded quietly (low priority, once per visit),
+        so a click finds them in the browser's cache. Skipped on data-saving and very slow
+        connections.
+     The script uses block comments only: this site's pages are compressed onto one line
+     when built, where a line comment would swallow the rest of the script. -->
 <script type="speculationrules">
 {"prerender": [{"where": {"or": [{"href_matches": "/"}, {"href_matches": "/thoughts/"}, {"href_matches": "/wiki/"}, {"href_matches": "/papers/"}]}, "eagerness": "moderate"}]}
 </script>
@@ -54,7 +56,7 @@
   function warm() {
     pages.forEach(function (p) {
       var here = location.pathname;
-      if (here === p || (p !== "/" && here.indexOf(p) === 0)) return;   // the page we are on
+      if (here === p || (p !== "/" && here.indexOf(p) === 0)) return;   /* the page we are on */
       fetch(p, { priority: "low" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
         var doc = new DOMParser().parseFromString(html, "text/html"), base = new URL(p, location.origin);
         var parts = doc.querySelectorAll('link[rel="stylesheet"][href], script[src], link[rel="preload"][as="fetch"][href]');
@@ -65,9 +67,9 @@
       }).catch(function () {});
     });
   }
-  // at once, not after a wait: a visitor may click within the first second. The requests
-  // are marked low priority, so this page's own files still come first.
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", warm); else warm();
+  /* once this page has finished loading, its picture included: started any earlier, these */
+  /* downloads share the connection with the page's own files on a first visit */
+  if (document.readyState === "complete") warm(); else window.addEventListener("load", warm);
 })();
 </script>
 {% endraw %}
