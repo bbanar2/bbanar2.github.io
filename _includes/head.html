@@ -21,6 +21,10 @@
      text can show. The one every page needs is fetched along with the page, and so is the
      profile picture, so it does not start only once the page has been laid out. -->
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- the two icon fonts (link icons beside the picture and in the footer): fetched along
+     with the page too, so the icons do not pop in after the text -->
+<link rel="preload" href="/assets/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
 {% if page.author_profile and site.author.avatar %}<link rel="preload" as="image" href="{{ site.author.avatar | prepend: "/images/" | prepend: base_path }}">{% endif %}
 
 <!-- For all browsers -->
