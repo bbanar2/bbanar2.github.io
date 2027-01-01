@@ -16,9 +16,12 @@
 </script>
 
 <!-- Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!-- The fonts are served from this site (see assets/fonts and the @font-face rules in
+     assets/css/main.scss), not from Google: no second and third server to reach before
+     text can show. The one every page needs is fetched along with the page, and so is the
+     profile picture, so it does not start only once the page has been laid out. -->
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+{% if page.author_profile and site.author.avatar %}<link rel="preload" as="image" href="{{ site.author.avatar | prepend: "/images/" | prepend: base_path }}">{% endif %}
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
