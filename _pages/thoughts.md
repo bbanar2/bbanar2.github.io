@@ -18,9 +18,9 @@ Seriously, what's the difference? :)
 
 <hr class="take-divider">
 
-**A take:** In Music AI, regardless of autonomy/co-creation, local/non-local models, real-time/offline, single-push generation/text-to-music, or controllable generation, the main issue is aesthetics, and the cost of being unopinionated is too much, and the current music AI landscape is not doing well at all along these lines. I've come across this view a lot in musical communities; people who have soloed on stage at paid gigs in front of a couple of hundred people mostly agree, based on my conversations. Sorry not sorry, I have to be strongly opinionated here, for the greater good :)
+**A take:** In Music AI, regardless of autonomy/co-creation, local/non-local models, real-time/offline, or single-push generation/text-to-music/controllable generation, the main issue is aesthetics. The cost of being unopinionated is too much and the current music AI landscape is not doing well at all along these lines. I've come across this view a lot in musical communities; people who have soloed on stage at paid gigs in front of a couple of hundred people mostly agree, based on my conversations. Sorry not sorry, I have to be strongly opinionated here, for the greater good :)
 
-Regardless of where the system sits in terms of these axes, it should have serious autonomy to be respected and at the same time that autonomy should be well-utilised. **The system should make decisions and they'd better be good ones**, this is an AI-based setting anyway. The 808-effect analogy mostly doesn't hold here; machines should be much more involved now, doing much more heavy lifting in terms of creativity.
+Regardless of where a music AI system sits in terms of these axes, it should have serious autonomy to be respected and at the same time that autonomy should be well-utilised. **The system should make decisions and they'd better be good ones**, this is an AI-based setting anyway. The 808 analogy mostly doesn't hold here; machines should be much more involved now, doing much more of the creative heavy lifting. This is the era of intelligence, and creativity is no exception; anything less leaves too much on the table.
 
 <hr class="take-divider">
 
