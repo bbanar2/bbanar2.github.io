@@ -26,7 +26,7 @@ Aesthetics is the bottleneck. The way through is better musical statement makers
 
 <hr class="take-divider">
 
-From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics, November 2, 2026, at Senate House: **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
+From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics (Senate House, 2 November 2026): **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
 
 <div class="slides" tabindex="0" aria-label="Slides: Aesthetics Is the Bottleneck in Music AI">
   <div class="slides__frame">
