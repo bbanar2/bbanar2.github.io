@@ -42,6 +42,25 @@
 
 /* Custom styles */
 
+// The two icon fonts, declared again with one thing added: while a font is still on its
+// way its icons stay blank. (The theme's own rules leave that to the browser, and some
+// show an empty square for each icon first.) Same files as the theme's rules; a later
+// rule for the same font takes the place of the earlier one.
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("../fonts/fa-solid-900.woff2") format("woff2"), url("../fonts/fa-solid-900.woff") format("woff");
+}
+@font-face {
+  font-family: 'Font Awesome 5 Brands';
+  font-style: normal;
+  font-weight: normal;
+  font-display: block;
+  src: url("../fonts/fa-brands-400.woff2") format("woff2"), url("../fonts/fa-brands-400.woff") format("woff");
+}
+
 // Inter and Playfair Display, served from this site (the files Google Fonts serves, copied
 // to assets/fonts). Text waits for its font for a moment instead of showing first in a
 // stand-in font and then changing. The Paper Map page uses the same Inter files.
