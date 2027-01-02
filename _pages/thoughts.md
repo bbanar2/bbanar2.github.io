@@ -22,6 +22,8 @@ Seriously, what's the difference? :)
 
 Regardless of where a music AI system sits in terms of these axes, it should have serious autonomy to be respected and at the same time that autonomy should be well-utilised. Autonomy and co-creation are not a zero-sum game: a more autonomous, creative system amplifies its partner instead of taking their share. **The system should make decisions and they'd better be good ones**, this is an AI-based setting anyway. The 808 analogy mostly doesn't hold here; machines should be much more involved now, doing much more of the creative heavy lifting. This is the era of intelligence, and creativity is no exception; anything less leaves too much on the table.
 
+Aesthetics is the bottleneck. The way through is better musical statement makers, collaborative or not. Making a statement takes autonomy, the room to decide. Making it a good one means exhibiting creative behaviour and guiding it towards particular aesthetics. Aesthetics is what directs, shapes and disciplines creativity.
+
 <hr class="take-divider">
 
 From an invited talk at the London Interdisciplinary Music Research Initiative, 2nd Workshop on Interdisciplinary Conversations on Aesthetics, November 2, 2026, at Senate House: **Aesthetics Is the Bottleneck in Music AI**. The take above in more detail.
